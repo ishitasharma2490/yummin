@@ -1,0 +1,55 @@
+.login-container {
+    width: 400px;
+    padding: 50px 40px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+    text-align: center;
+    min-height: 520px;
+    margin: 60px auto 0;  /* TOP   LEFT/RIGHT   BOTTOM */
+}
+
+
+
+.login-container h2 {
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.login-form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    background: #ff6347;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.login-form button:hover {
+    background: #e53b24;
+}
+
+.signup-link {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.signup-link a {
+    color: #ff6347;
+    text-decoration: none;
+}
