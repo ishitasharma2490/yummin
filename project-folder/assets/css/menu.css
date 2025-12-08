@@ -1,26 +1,102 @@
-body.menu-page {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
-  margin: 0;
-  padding: 0;
-  background-color: #f0f0f0;
-  font-family: Arial, sans-serif;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
 }
-.loader {
-  width: 50px;
-  height: 50px;
-  border: 5px solid #e0e0e0;
-  border-top-color: #3498db;
-  border-radius: 50%;
-  animation: spin 1.2s linear infinite;
+
+body {
+    background-color: #FAF7F2;
+    color: #333;
+    line-height: 1.6;
 }
-@keyframes spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.menu-header {
+    padding-top: 120px; 
+    padding-bottom: 40px;
+    text-align: center;
+    background-color: #FFE8E8;
+}
+
+.menu-header h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    color: #FF4D4D;
+}
+
+.menu-header p {
+    font-size: clamp(16px, 2vw, 18px);
+    margin-top: 10px;
+}
+.menu-category {
+    margin-top: 50px;
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #1A2E40;
+    font-weight: bold;
+}
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.menu-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    padding-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+}
+
+.menu-card h4 {
+    margin: 10px;
+    font-size: 20px;
+    color: #FF4D4D;
+}
+
+.menu-card p {
+    margin: 0 10px 10px;
+}
+
+.price {
+    display: inline-block;
+    margin-left: 10px;
+    font-weight: bold;
+    color: #1A2E40;
+    font-size: 18px;
+}
+.selected {
+    border: 2px solid #ff5733;
+    transform: scale(1.03);
+    transition: 0.2s;
+}
+
+footer {
+    background-color: #1A2E40;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
 }

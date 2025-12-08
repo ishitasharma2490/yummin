@@ -1,3 +1,4 @@
+
 .login-container {
     width: 400px;
     padding: 50px 40px;
@@ -6,14 +7,16 @@
     box-shadow: 0 0 15px rgba(0,0,0,0.15);
     text-align: center;
     min-height: 520px;
-    margin: 60px auto 0;  
+    margin: 60px auto 0; 
 }
+
 .login-container h2 {
     margin-bottom: 20px;
     color: #333;
     font-size: 40px;
     font-weight: 700;
 }
+
 .login-form input {
     width: 100%;
     padding: 12px;
@@ -22,6 +25,7 @@
     border: 1px solid #ccc;
     font-size: 16px;
 }
+
 .login-form button {
     width: 100%;
     padding: 12px;
@@ -34,14 +38,22 @@
     cursor: pointer;
     transition: 0.3s ease;
 }
+
 .login-form button:hover {
     background: #e53b24;
 }
+
 .signup-link {
     margin-top: 15px;
     font-size: 14px;
 }
+
 .signup-link a {
     color: #ff6347;
     text-decoration: none;
+}
+
+
+.login-section {
+    padding-top: 90px; 
 }

@@ -11,7 +11,6 @@ body {
     color: #333;
 
 }
-
 .container {
     width: 90%;
     max-width: 1200px;
@@ -120,7 +119,6 @@ nav ul li a.btn {
     padding: 20px;
 }
 
-
 .card {
     background-color: #fff;
     width: 350px;
@@ -141,7 +139,6 @@ nav ul li a.btn {
     height: 250px; 
     object-fit: cover;
 }
-
 
 .card h3 {
     margin: 10px 0;
@@ -172,7 +169,7 @@ footer {
 
 .gallery-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); /* matching popular dishes */
+    grid-template-columns: repeat(3, 1fr); 
     gap: 25px; 
     padding: 20px;
 }

@@ -5,22 +5,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login - YumMin</title>
     <link rel="stylesheet" href="./assets/css/login.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
 </head>
 
 <body>
-
+    <header>
+        <div class="container">
+            <h1 class="logo">YumMin</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html" class="btn">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section class="login-section">
     <div class="login-container">
-        <h2>Login</h2>
+    <h2>Login</h2>
 
-        <form class="login-form">
-            <input type="email" placeholder="Enter your email" required>
-            <input type="password" placeholder="Enter your password" required>
+    <form class="login-form">
+        <input type="email" placeholder="Enter your email" required>
+        <input type="password" placeholder="Enter your password" required>
 
-            <button type="submit">Login</button>
+        <button type="submit">Login</button>
 
-            <p class="signup-link">Don't have an account? <a href="#">Sign up</a></p>
-        </form>
+        <p class="signup-link">Don't have an account? <a href="#">Sign up</a></p>
+    </form>
     </div>
-
+    </section>
+<script src="./assets/js/login.js"></script>
 </body>
 </html>
+
